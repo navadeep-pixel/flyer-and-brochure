@@ -1,0 +1,6 @@
+{
+  "name": "Flyer and Brochure Content Generator",
+  "description": "Professional AI-powered copywriting generator for print-ready marketing flyers and brochures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
